@@ -2,6 +2,10 @@
 
 **Portfolio case study | Security automation, agent orchestration, and defensive engineering**
 
+## [▶ Launch the interactive workflow animation](https://softmetapod.github.io/portfolio/AI-Assisted-SecOps/workflow.html)
+
+**Live browser demo · 22 interactive chapters · No download or installation required.** Explore agent routing, evidence collection, validation, correction loops, and continuous improvement.
+
 ## Executive summary
 
 This project documents a security operations architecture in which a lead Codex session scopes investigations and gathers authorized evidence, while specialized restricted workers analyze minimized evidence packets. An independent review checks material conclusions before the lead returns a finding. An optional dependency-aware graph runner coordinates repeatable workflows, and a controlled feedback process turns validated lessons into tested improvements.
@@ -13,7 +17,7 @@ The design addresses three common problems: duplicated investigative effort, inc
 ## Explore the project
 
 - [Build and implementation guide](BUILD.md) — from discovery and role design to isolation, orchestration, validation, and recovery.
-- [Interactive workflow animation](workflow.html) — a self-contained browser simulation with chapter selection, playback, speed controls, and evidence flow. Download the HTML and open it locally; GitHub's source viewer does not execute it.
+- [Live interactive workflow animation](https://softmetapod.github.io/portfolio/AI-Assisted-SecOps/workflow.html) — browser-based simulation with chapter selection, playback, speed controls, and animated evidence flow. [HTML source / offline version](workflow.html).
 - [Validation and operational checklist](BUILD.md#8-validation-and-acceptance) — tests and evidence requirements for deployment.
 
 ## Architecture
