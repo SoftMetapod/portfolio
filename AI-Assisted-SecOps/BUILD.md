@@ -1,6 +1,6 @@
 # Build guide — evidence-driven AI SecOps
 
-[Project overview](README.md) · [Interactive demo](workflow.html)
+[Project overview](README.md) · **[▶ Launch live interactive demo](https://softmetapod.github.io/portfolio/AI-Assisted-SecOps/workflow.html)** · [HTML source](workflow.html)
 
 This guide explains how to reproduce the architecture in a separate authorized lab. It describes design contracts and implementation steps rather than distributing private workplace code. Example filenames, budgets, schemas and commands are clean-room suggestions. Check your installed Codex version and official documentation for supported agent, skill, permission and sandbox settings before implementing them.
 
@@ -192,4 +192,4 @@ For each task, record scope, evidence references, disposition, confidence, remai
 
 In a non-production lab, create the project guidance and a synthetic packet. Implement one restricted evidence review path and verify its effective access before adding additional roles. Next, add independent validation and the bounded correction loop. Only after those are tested should you integrate authorized source reads, graph execution, knowledge retrieval, and controlled improvement.
 
-The [interactive demo](workflow.html) illustrates these boundaries and both loops without contacting any service.
+The [interactive demo](https://softmetapod.github.io/portfolio/AI-Assisted-SecOps/workflow.html) illustrates these boundaries and both loops without contacting any service.
