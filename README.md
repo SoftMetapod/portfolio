@@ -89,7 +89,7 @@ I am a Cybersecurity Engineer with over seven years of experience in technical s
 
 | Project | Description | Tools |
 |---------|-------------|-------|
-| [AI-Assisted SecOps Orchestration](AI-Assisted-SecOps/README.md) | Evidence-driven Codex architecture, restricted specialist reviews, graph orchestration, security validation, controlled improvement, and a 22-chapter interactive workflow demo. Includes a sanitized clean-room build guide. | OpenAI Codex, Python, MCP, Mermaid, JavaScript |
+| [AI-Assisted SecOps Orchestration](AI-Assisted-SecOps/README.md) | Evidence-driven Codex architecture, restricted specialist reviews, graph orchestration, security validation, controlled improvement, and a 22-chapter interactive workflow demo. **[▶ Launch live demo](https://softmetapod.github.io/portfolio/AI-Assisted-SecOps/workflow.html)**. Includes a sanitized clean-room build guide. | OpenAI Codex, Python, MCP, Mermaid, JavaScript |
 | [Python Security Toolkit](Python%20Security%20Toolkit/Python%20Security%20Toolkit.md) | Collection of practical security automation scripts — IOC scanner for hash-based threat detection, auth log analyzer with brute force detection, network reconnaissance scanner, and phishing URL analyzer with risk scoring. Includes sample data for testing. | Python, Hashlib, Socket, Argparse |
 | [PowerShell Azure Security Audit](PowerShell%20Azure%20Security%20Audit/Azure%20Security%20Audit.md) | Enterprise Azure security audit toolkit — NSG misconfiguration detection, Storage Account security assessment, Azure AD/Entra ID identity audit (MFA gaps, stale accounts, privileged access review), and unified HTML posture report with automated scheduling. | PowerShell, Az Module, Microsoft Graph, Azure |
 
